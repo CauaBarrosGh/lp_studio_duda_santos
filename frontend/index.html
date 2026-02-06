@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Duda Santos | Beleza & Autoestima em Cubatão</title>
+
+    <meta name="description"
+        content="Realce sua beleza no Studio Duda Santos. Design de sobrancelhas, extensão de cílios, manicure e spa dos pés. Agende agora e transforme sua autoestima! ✨">
+
+    <link rel="icon" type="image/png" href="assets/img/logo.jpeg">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Configuração Tailwind Customizada -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        nude: {
+                            50: '#faf8f6',
+                            100: '#f5f0eb',
+                            200: '#ebe0d6',
+                            300: '#ddc9b8',
+                            400: '#d4b8a3',
+                            500: '#c19a7d',
+                            600: '#a87d5f',
+                            700: '#8a6449',
+                            800: '#6d4e37',
+                            900: '#4a3426',
+                        },
+                        rose: {
+                            gold: '#e8c4b8',
+                            dust: '#d9a89f',
+                            deep: '#c89087',
+                        },
+                        gold: {
+                            light: '#f4e4d7',
+                            DEFAULT: '#d4af37',
+                            dark: '#b8953c',
+                        }
+                    },
+                    fontFamily: {
+                        'display': ['Cormorant Garamond', 'serif'],
+                        'body': ['Jost', 'sans-serif'],
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="antialiased">
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="font-display text-2xl sm:text-3xl font-semibold tracking-wide text-rose-deep">
+                    Studio Duda Santos
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#sobre"
+                        class="text-sm font-medium tracking-wider uppercase hover:text-rose-deep transition-colors">Sobre</a>
+                    <a href="#servicos"
+                        class="text-sm font-medium tracking-wider uppercase hover:text-rose-deep transition-colors">Serviços</a>
+                    <a href="#galeria"
+                        class="text-sm font-medium tracking-wider uppercase hover:text-rose-deep transition-colors">Galeria</a>
+                    <a href="#depoimentos"
+                        class="text-sm font-medium tracking-wider uppercase hover:text-rose-deep transition-colors">Depoimentos</a>
+                    <a href="https://api.whatsapp.com/send?phone=5511912532971&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                        class="btn-primary px-6 py-3 rounded-full text-white text-sm font-semibold tracking-wide">
+                        Agendar Agora
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-rose-deep">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass border-t border-rose-gold/20">
+            <div class="px-4 py-6 space-y-4">
+                <a href="#sobre"
+                    class="block text-sm font-medium uppercase tracking-wider hover:text-rose-deep transition-colors">Sobre</a>
+                <a href="#servicos"
+                    class="block text-sm font-medium uppercase tracking-wider hover:text-rose-deep transition-colors">Serviços</a>
+                <a href="#galeria"
+                    class="block text-sm font-medium uppercase tracking-wider hover:text-rose-deep transition-colors">Galeria</a>
+                <a href="#depoimentos"
+                    class="block text-sm font-medium uppercase tracking-wider hover:text-rose-deep transition-colors">Depoimentos</a>
+                <a href="https://api.whatsapp.com/send?phone=5511912532971&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                    class="btn-primary block text-center px-6 py-3 rounded-full text-white text-sm font-semibold">
+                    Agendar Agora
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="inicio" class="hero-gradient min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-10 w-32 h-32 bg-rose-gold/10 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-20 left-10 w-40 h-40 bg-rose-dust/10 rounded-full blur-3xl animate-float delay-300">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Text Content -->
+                <div class="text-center lg:text-left">
+                    <h1
+                        class="font-display text-5xl sm:text-6xl lg:text-7xl font-semibold text-gray-900 mb-6 leading-tight opacity-0 animate-fadeInUp delay-100">
+                        Realce Sua<br />
+                        <span class="text-rose-deep">Beleza Natural</span>
+                    </h1>
+
+                    <p
+                        class="text-lg sm:text-xl text-gray-600 mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0 opacity-0 animate-fadeInUp delay-200">
+                        Aqui, cada detalhe é pensado para realçar sua beleza natural, elevar sua autoestima e fazer você
+                        sair se sentindo ainda mais confiante e linda.
+                    </p>
+
+                    <div
+                        class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start opacity-0 animate-fadeInUp delay-300">
+                        <a href="https://api.whatsapp.com/send?phone=5511912532971&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                            class="btn-primary px-8 py-4 rounded-full text-white font-semibold tracking-wide inline-flex items-center justify-center gap-3 group">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            Agendar pelo WhatsApp
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#servicos"
+                            class="btn-outline px-8 py-4 rounded-full font-semibold tracking-wide inline-flex items-center justify-center gap-3">
+                            Ver Serviços
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 mt-12 opacity-0 animate-fadeInUp delay-400">
+                        <div class="text-center lg:text-left">
+                            <div class="text-3xl font-display font-semibold text-rose-deep stat-number">+1000</div>
+                            <div class="text-sm text-gray-600 mt-1">Clientes Atendidas</div>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <div class="text-3xl font-display font-semibold text-rose-deep stat-number">4</div>
+                            <div class="text-sm text-gray-600 mt-1">Anos de Experiência</div>
+                        </div>
+                        <div class="text-center lg:text-left">
+                            <div class="text-3xl font-display font-semibold text-rose-deep stat-number">100%</div>
+                            <div class="text-sm text-gray-600 mt-1">Satisfação</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative opacity-0 animate-fadeIn delay-500 max-w-sm mx-auto mb-24">
+                    <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-xl">
+                        <img src="assets/img/duda.png" alt="Studio Duda Santos" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Decorative Frame -->
+                    <div class="absolute -inset-3 border border-rose-gold/30 rounded-3xl -z-10"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SOBRE ==================== -->
+    <section id="sobre" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="inline-flex items-center gap-2 mb-4">
+                    <span class="decorative-dot"></span>
+                    <span class="text-sm tracking-[0.3em] uppercase text-rose-deep font-medium">Nossa História</span>
+                    <span class="decorative-dot"></span>
+                </div>
+                <h2 class="font-display text-4xl sm:text-5xl font-semibold text-gray-900 mb-4">
+                    Mais Que um Salão,<br />Um Sonho Realizado
+                </h2>
+                <div class="decorative-line mx-auto"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <p class="text-lg text-gray-600 leading-relaxed mb-6">
+                        No <strong>Studio Duda Santos</strong>, acreditamos que beleza e autoestima caminham juntas.
+                        Cada serviço é pensado para realçar o que há de mais único em você, respeitando sua essência
+                        e potencializando sua confiança.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed mb-8">
+                        Com mais de 1000 clientes atendidas e anos de dedicação, nosso compromisso é oferecer uma
+                        experiência completa de cuidado, beleza e acolhimento em cada visita.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-heart text-rose-deep text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Atendimento Personalizado</h4>
+                                <p class="text-sm text-gray-600">Cada cliente é única e merece atenção exclusiva</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-gem text-rose-deep text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Produtos Premium</h4>
+                                <p class="text-sm text-gray-600">Apenas marcas de alta qualidade e confiança</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-shield-alt text-rose-deep text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Ambiente Seguro</h4>
+                                <p class="text-sm text-gray-600">Higienização rigorosa e protocolos de segurança</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-award text-rose-deep text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-900 mb-1">Profissionais Qualificados</h4>
+                                <p class="text-sm text-gray-600">Equipe treinada e apaixonada pelo que faz</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 reveal">
+                    <div class="space-y-4">
+                        <div class="aspect-square rounded-2xl overflow-hidden">
+                            <img src="assets/img/unha4.png" alt="Unhas" class="w-full h-full object-cover">
+                        </div>
+                        <div class="aspect-square rounded-2xl overflow-hidden">
+                            <img src="assets/img/cilios.png" alt="Cílios" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="space-y-4 pt-8">
+                        <div class="aspect-square rounded-2xl overflow-hidden">
+                            <img src="assets/img/unha5.png" alt="Unhas" class="w-full h-full object-cover">
+                        </div>
+                        <div class="aspect-square rounded-2xl overflow-hidden">
+                            <img src="assets/img/unha3.png" alt="Unhas" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVIÇOS ==================== -->
+    <section id="servicos" class="section-padding bg-gradient-to-b from-nude-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="inline-flex items-center gap-2 mb-4">
+                    <span class="decorative-dot"></span>
+                    <span class="text-sm tracking-[0.3em] uppercase text-rose-deep font-medium">Nossos Serviços</span>
+                    <span class="decorative-dot"></span>
+                </div>
+                <h2 class="font-display text-4xl sm:text-5xl font-semibold text-gray-900 mb-4">
+                    Serviços Que Transformam
+                </h2>
+                <div class="decorative-line mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Cada detalhe pensado para realçar sua beleza natural e elevar sua autoestima
+                </p>
+            </div>
+
+            <div id="servicos-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Services will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DIFERENCIAIS ==================== -->
+    <section class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass rounded-3xl p-8 sm:p-12 reveal">
+                <div class="text-center mb-12">
+                    <h2 class="font-display text-3xl sm:text-4xl font-semibold text-gray-900 mb-4">
+                        Por Que Escolher o Studio Duda Santos?
+                    </h2>
+                    <div class="decorative-line mx-auto"></div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-rose-gold to-rose-dust rounded-2xl flex items-center justify-center mx-auto mb-4 transform hover:rotate-12 transition-transform">
+                            <i class="fas fa-user-graduate text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Profissionais Certificados</h3>
+                        <p class="text-sm text-gray-600">Equipe qualificada e em constante atualização</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-rose-gold to-rose-dust rounded-2xl flex items-center justify-center mx-auto mb-4 transform hover:rotate-12 transition-transform">
+                            <i class="fas fa-spa text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Ambiente Acolhedor</h3>
+                        <p class="text-sm text-gray-600">Espaço confortável e relaxante para você</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-rose-gold to-rose-dust rounded-2xl flex items-center justify-center mx-auto mb-4 transform hover:rotate-12 transition-transform">
+                            <i class="fas fa-clock text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Horários Flexíveis</h3>
+                        <p class="text-sm text-gray-600">Agendamento fácil que se adapta à sua rotina</p>
+                    </div>
+
+                    <div class="text-center">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-rose-gold to-rose-dust rounded-2xl flex items-center justify-center mx-auto mb-4 transform hover:rotate-12 transition-transform">
+                            <i class="fas fa-star text-white text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Resultados Garantidos</h3>
+                        <p class="text-sm text-gray-600">Satisfação comprovada de centenas de clientes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALERIA ==================== -->
+    <section id="galeria" class="section-padding bg-gradient-to-b from-nude-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="inline-flex items-center gap-2 mb-4">
+                    <span class="decorative-dot"></span>
+                    <span class="text-sm tracking-[0.3em] uppercase text-rose-deep font-medium">Nosso Trabalho</span>
+                    <span class="decorative-dot"></span>
+                </div>
+                <h2 class="font-display text-4xl sm:text-5xl font-semibold text-gray-900 mb-4">
+                    Resultados Que Inspiram
+                </h2>
+                <div class="decorative-line mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 reveal">
+                <div class="gallery-item">
+                    <img src="assets/img/unha1.png" alt="Manicure 1" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Manicure Premium</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/unha2.png" alt="Manicure 2" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Nail Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/unha8.png" alt="Manicure 3" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Alongamento</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/unha7.png" alt="Unha 7" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Design Exclusivo</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/unha6.png" alt="Unha" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Alongamento</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/cilios1.png" alt="Cílios 1" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Volume Russo</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/cilios3.png" alt="Cílios 3" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Fio a Fio</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/pe1.png" alt="Pé" class="w-full h-full object-cover">
+                    <div class="gallery-overlay">
+                        <span class="text-white font-semibold">Spa dos Pés</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DEPOIMENTOS ==================== -->
+    <section id="depoimentos" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <div class="inline-flex items-center gap-2 mb-4">
+                    <span class="decorative-dot"></span>
+                    <span class="text-sm tracking-[0.3em] uppercase text-rose-deep font-medium">Depoimentos</span>
+                    <span class="decorative-dot"></span>
+                </div>
+                <h2 class="font-display text-4xl sm:text-5xl font-semibold text-gray-900 mb-4">
+                    O Que Nossas Clientes Dizem
+                </h2>
+                <div class="decorative-line mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card p-8 rounded-2xl shadow-lg reveal">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">
+                        "Atendimento impecável! A Duda é super atenciosa e caprichosa. Minhas unhas ficam perfeitas
+                        sempre.
+                        Já sou cliente há mais de um ano e não troco por nada!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-rose-gold/30 rounded-full flex items-center justify-center">
+                            <span class="font-semibold text-rose-deep">MC</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold">Maria Clara</div>
+                            <div class="text-sm text-gray-600">Cliente desde 2023</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card p-8 rounded-2xl shadow-lg reveal">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">
+                        "A extensão de cílios ficou incrível! Durou mais de 3 semanas e o efeito é muito natural.
+                        O ambiente é super aconchegante e a Duda é uma profissional excepcional."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-rose-gold/30 rounded-full flex items-center justify-center">
+                            <span class="font-semibold text-rose-deep">JS</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold">Juliana Santos</div>
+                            <div class="text-sm text-gray-600">Cliente desde 2022</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card p-8 rounded-2xl shadow-lg reveal">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-gray-700 mb-6 italic">
+                        "Melhor spa dos pés de cubatão! Saio de lá renovada. Os produtos são de altíssima qualidade
+                        e o cuidado com a higiene é exemplar. Super recomendo!"
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-rose-gold/30 rounded-full flex items-center justify-center">
+                            <span class="font-semibold text-rose-deep">PA</span>
+                        </div>
+                        <div>
+                            <div class="font-semibold">Patricia Almeida</div>
+                            <div class="text-sm text-gray-600">Cliente desde 2024</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CTA FINAL ==================== -->
+    <section
+        class="section-padding bg-gradient-to-br from-rose-gold/20 via-rose-dust/10 to-nude-50 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-rose-deep rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-rose-gold rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal">
+            <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-gray-900 mb-6">
+                Pronta Para Se Sentir<br />
+                <span class="text-rose-deep">Ainda Mais Bonita?</span>
+            </h2>
+            <p class="text-lg sm:text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Agende seu horário agora e descubra como pequenos cuidados podem transformar
+                sua autoestima e realçar sua beleza natural.
+            </p>
+            <a href="https://api.whatsapp.com/send?phone=5511912532971&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+                class="btn-primary px-10 py-5 rounded-full text-white text-lg font-semibold tracking-wide inline-flex items-center gap-3 group">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                Agendar Agora no WhatsApp
+                <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ==================== CONTATO ==================== -->
+    <section id="contato" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Info -->
+                <div class="reveal">
+                    <h2 class="font-display text-3xl sm:text-4xl font-semibold text-gray-900 mb-8">
+                        Venha Nos Visitar
+                    </h2>
+
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-rose-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Endereço</h4>
+                                <p class="text-gray-600">R. São João, 413 - Vila Nova</p>
+                                <p class="text-gray-600">Cubatão - SP - CEP 11520-160</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-rose-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">Horário de Funcionamento</h4>
+                                <p class="text-gray-600">Terça a Sábado: 08:00 - 20:00</p>
+                                <p class="text-gray-600">Domingo e Segunda: Fechado</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-rose-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-1">WhatsApp</h4>
+                                <a href="https://api.whatsapp.com/send?phone=5511912532971"
+                                    class="text-rose-deep hover:underline">
+                                    (11) 91253-2971
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 bg-rose-gold/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-share-nodes text-rose-deep"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2">Redes Sociais</h4>
+                                <div class="flex gap-3">
+                                    <a href="https://www.instagram.com/studiodudasantoos_/" target="_blank"
+                                        class="w-10 h-10 bg-rose-gold hover:bg-rose-dust rounded-full flex items-center justify-center text-white transition-colors">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="https://www.tiktok.com/@maria.eduarda.sil8" target="_blank"
+                                        class="w-10 h-10 bg-rose-gold hover:bg-rose-dust rounded-full flex items-center justify-center text-white transition-colors">
+                                        <i class="fab fa-tiktok"></i>
+                                    </a>
+                                    <a href="https://api.whatsapp.com/send?phone=5511912532971" target="_blank"
+                                        class="w-10 h-10 bg-rose-gold hover:bg-rose-dust rounded-full flex items-center justify-center text-white transition-colors">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="reveal">
+                    <div class="rounded-2xl overflow-hidden shadow-xl h-[400px] lg:h-full">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1823.8658979081665!2d-46.4271942725488!3d-23.899127463326746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce1a0934cd36a5%3A0xcfe72f824495b9e2!2sR.%20S%C3%A3o%20Jo%C3%A3o%2C%20413%20-%20Vila%20Nova%2C%20Cubat%C3%A3o%20-%20SP%2C%2011520-160!5e0!3m2!1spt-BR!2sbr!4v1762378732797!5m2!1spt-BR!2sbr"
+                            class="w-full h-full" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-nude-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="font-display text-2xl font-semibold mb-4 text-gold-light">Studio Duda Santos</h3>
+                    <p class="text-nude-300 text-sm">
+                        Realçando sua beleza natural com cuidado, técnica e dedicação desde 2022.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-gold-light">Links Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#sobre" class="text-nude-300 hover:text-gold-light transition-colors">Sobre Nós</a>
+                        </li>
+                        <li><a href="#servicos"
+                                class="text-nude-300 hover:text-gold-light transition-colors">Serviços</a></li>
+                        <li><a href="#galeria" class="text-nude-300 hover:text-gold-light transition-colors">Galeria</a>
+                        </li>
+                        <li><a href="#depoimentos"
+                                class="text-nude-300 hover:text-gold-light transition-colors">Depoimentos</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-gold-light">Contato</h4>
+                    <ul class="space-y-2 text-sm text-nude-300">
+                        <li>R. São João, 413 - Vila Nova</li>
+                        <li>Cubatão - SP</li>
+                        <li>(11) 91253-2971</li>
+                        <li>Terça a Sábado: 08:00 - 20:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-nude-700 pt-8 text-center text-sm text-nude-400">
+                <p>© <span id="currentYear"></span> Studio Duda Santos. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== WHATSAPP FLOAT ==================== -->
+    <a href="https://api.whatsapp.com/send?phone=5511912532971&text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+        target="_blank"
+        class="whatsapp-float fixed bottom-6 right-6 w-16 h-16 rounded-full flex items-center justify-center text-white shadow-2xl z-50 group">
+        <i class="fab fa-whatsapp text-3xl group-hover:scale-110 transition-transform"></i>
+    </a>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
